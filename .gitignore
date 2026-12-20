@@ -223,3 +223,5 @@ sac_model.zip
 *.tar.gz
 models/ppo_model.zip
 models/sac_model.zip
+*.csv
+*.pkl
